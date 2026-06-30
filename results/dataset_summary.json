@@ -1,0 +1,98 @@
+{
+  "total_records": 6926,
+  "total_features": 17,
+  "missing_values": 621,
+  "duplicates": 0,
+  "columns": [
+    "name",
+    "year",
+    "selling_price",
+    "km_driven",
+    "fuel",
+    "seller_type",
+    "transmission",
+    "owner",
+    "mileage",
+    "engine",
+    "max_power",
+    "seats",
+    "Brand",
+    "Model",
+    "mileage_kmpl",
+    "engine_cc",
+    "max_power_bhp"
+  ],
+  "brands_count": 32,
+  "fuel_distribution": {
+    "Diesel": 3755,
+    "Petrol": 3077,
+    "CNG": 56,
+    "LPG": 38
+  },
+  "transmission_distribution": {
+    "Manual": 6342,
+    "Automatic": 584
+  },
+  "owner_distribution": {
+    "First Owner": 4242,
+    "Second Owner": 1974,
+    "Third Owner": 536,
+    "Fourth & Above Owner": 169,
+    "Test Drive Car": 5
+  },
+  "seats_distribution": {
+    "5": 5415,
+    "7": 1013,
+    "8": 222,
+    "4": 124,
+    "9": 74,
+    "6": 57,
+    "10": 19,
+    "2": 2
+  },
+  "price_stats": {
+    "mean": 517270.6784579844,
+    "median": 400000.0,
+    "min": 29999.0,
+    "max": 10000000.0,
+    "std": 519766.9859853489
+  },
+  "missing_values_per_col": {
+    "name": 0,
+    "year": 0,
+    "selling_price": 0,
+    "km_driven": 0,
+    "fuel": 0,
+    "seller_type": 0,
+    "transmission": 0,
+    "owner": 0,
+    "mileage": 208,
+    "engine": 208,
+    "max_power": 205,
+    "seats": 0,
+    "Brand": 0,
+    "Model": 0,
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "max_power_bhp": 0
+  },
+  "feature_dtypes": {
+    "name": "str",
+    "year": "int64",
+    "selling_price": "int64",
+    "km_driven": "int64",
+    "fuel": "str",
+    "seller_type": "str",
+    "transmission": "str",
+    "owner": "str",
+    "mileage": "str",
+    "engine": "str",
+    "max_power": "str",
+    "seats": "int64",
+    "Brand": "str",
+    "Model": "str",
+    "mileage_kmpl": "float64",
+    "engine_cc": "float64",
+    "max_power_bhp": "float64"
+  }
+}
